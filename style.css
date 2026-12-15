@@ -651,20 +651,24 @@ button:hover {
         font-size: 70px;
     }
 }
+
 /* ===== REPRODUCTOR MUSICAL ===== */
 
 .reproductor-musica {
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 30px 15px;
+    text-align: center;
+    padding: 30px 0;
     background: #fff0f3;
+    box-sizing: border-box;
+    margin: 0 auto;
 }
 
 #botonMusica {
     display: block;
-    visibility: visible;
-    opacity: 1;
+    margin: 0 auto;
     background: linear-gradient(135deg, #e75480, #d6336c);
     color: white;
     border: none;
