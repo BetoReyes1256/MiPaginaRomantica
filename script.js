@@ -42,3 +42,26 @@ function actualizarContador() {
 
 actualizarContador();
 setInterval(actualizarContador, 60000);
+
+function controlarMusica() {
+
+    const musica = document.getElementById("miMusica");
+    const boton = document.getElementById("botonMusica");
+
+    if (musica.paused) {
+
+        musica.play()
+            .then(() => {
+                boton.textContent = "♫ Pausar nuestra canción";
+            })
+            .catch(() => {
+                alert("No se pudo reproducir la canción. Revisa el archivo MP3.");
+            });
+
+    } else {
+
+        musica.pause();
+        boton.textContent = "♫ Reproducir nuestra canción";
+
+    }
+}

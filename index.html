@@ -33,7 +33,19 @@
         </button>
 
     </main>
+<!-- REPRODUCTOR DE MÚSICA -->
 
+<div class="reproductor-musica">
+
+    <audio id="miMusica" loop>
+        <source src="musica/nuestra-cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="botonMusica" onclick="controlarMusica()">
+        ♫ Reproducir nuestra canción
+    </button>
+
+</div>
 <!-- SECCION: NUESTROS RECUERDOS -->
 
 <section class="galeria" id="recuerdos">
@@ -209,6 +221,7 @@
     </div>
 
 </section>
+
     <script src="script.js"></script>
 
 </body>
