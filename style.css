@@ -655,20 +655,17 @@ button:hover {
 /* ===== REPRODUCTOR MUSICAL ===== */
 
 .reproductor-musica {
-    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    text-align: center;
-    padding: 30px 0;
+    padding: 30px 15px;
     background: #fff0f3;
-    box-sizing: border-box;
-    margin: 0 auto;
 }
 
 #botonMusica {
     display: block;
-    margin: 0 auto;
+    visibility: visible;
+    opacity: 1;
     background: linear-gradient(135deg, #e75480, #d6336c);
     color: white;
     border: none;
