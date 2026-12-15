@@ -1,0 +1,653 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+
+body {
+    background: linear-gradient(
+        135deg,
+        #fff0f3,
+        #fce1e8,
+        #fff7f0
+    );
+
+    font-family: Georgia, serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+
+/* PORTADA CENTRADA */
+
+.bienvenida {
+    width: 100%;
+    max-width: 650px;
+    min-height: 100vh;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.bienvenida .corazon {
+    color: #c75b7a;
+    font-size: 65px;
+    margin-bottom: 25px;
+    animation: latido 1.5s infinite;
+}
+
+.bienvenida .subtitulo {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #a56b7b;
+    margin-bottom: 25px;
+}
+
+.bienvenida h1 {
+    color: #713d50;
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 25px;
+}
+
+.bienvenida .mensaje {
+    color: #795d68;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+
+}
+
+/* GALERIA DE RECUERDOS */
+
+.galeria {
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.encabezado-galeria {
+    max-width: 650px;
+    margin: 0 auto 60px;
+}
+
+.etiqueta {
+    color: #a56b7b;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.galeria h2 {
+    font-size: 42px;
+    color: #713d50;
+    margin: 20px 0;
+}
+
+.descripcion-galeria {
+    color: #795d68;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* DISTRIBUCION DE FOTOGRAFIAS */
+
+.contenedor-fotos {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(210px, 1fr));
+
+    gap: 45px 30px;
+    align-items: center;
+}
+
+/* EFECTO POLAROID */
+
+.polaroid {
+    background: #fffdfb;
+    padding: 12px 12px 22px;
+
+    box-shadow:
+        0 8px 20px rgba(80, 40, 50, 0.15);
+
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.polaroid p {
+    font-family: Georgia, serif;
+    color: #795d68;
+    font-size: 15px;
+    margin: 17px 0 0;
+}
+
+/* INCLINACIONES DIFERENTES */
+
+.polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(3n) {
+    transform: rotate(-5deg);
+}
+
+/* MOVIMIENTO AL PASAR EL MOUSE */
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.06);
+    box-shadow:
+        0 15px 30px rgba(80, 40, 50, 0.22);
+
+    z-index: 2;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 600px) {
+
+    .galeria {
+        padding: 60px 18px;
+    }
+
+    .galeria h2 {
+        font-size: 32px;
+    }
+
+    .contenedor-fotos {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px 15px;
+    }
+
+    .polaroid {
+        padding: 7px 7px 15px;
+    }
+
+    .polaroid img {
+        height: 150px;
+    }
+
+    .polaroid p {
+        font-size: 11px;
+    }
+}
+/* DISEÑO DEL BOTÓN */
+
+button {
+    background: linear-gradient(135deg, #e75480, #d6336c);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(214, 51, 108, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(214, 51, 108, 0.35);
+}
+
+/* CARTA DE AMOR */
+
+.carta {
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.papel-carta {
+    background: #fffaf3;
+    max-width: 650px;
+    width: 100%;
+    padding: 45px;
+    box-sizing: border-box;
+    border: 1px solid #f1d5d8;
+    border-radius: 8px;
+    box-shadow: 0 10px 35px rgba(120, 60, 70, 0.15);
+    line-height: 1.9;
+    color: #684b50;
+}
+
+.encabezado-carta {
+    text-align: center;
+    letter-spacing: 3px;
+    color: #c45b78;
+    font-size: 13px;
+}
+
+.papel-carta h2 {
+    text-align: center;
+    color: #b94e70;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+.saludo {
+    color: #b94e70;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.papel-carta p {
+    text-align: justify;
+    font-size: 16px;
+}
+
+.papel-carta .despedida {
+    text-align: right;
+    margin-top: 35px;
+    color: #b94e70;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .papel-carta {
+        padding: 25px;
+    }
+
+    .papel-carta h2 {
+        font-size: 23px;
+    }
+}
+#mi-carta {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    width: 100%;
+    min-height: 400px;
+    padding: 80px 20px;
+    box-sizing: border-box;
+    background: #fce1e8;
+    justify-content: center;
+    align-items: center;
+}
+
+#mi-carta .papel-carta {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background: #fffaf3;
+    color: #684b50;
+    box-sizing: border-box;
+}
+
+/* ===== CARTA ROMÁNTICA Y ELEGANTE ===== */
+
+.carta {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        180deg,
+        #fff0f3,
+        #fce4ec,
+        #fff7f0
+    );
+}
+
+.papel-carta {
+    position: relative;
+    background: #fffdf8;
+    max-width: 680px;
+    width: 100%;
+    padding: 55px 60px;
+    box-sizing: border-box;
+
+    border: 1px solid #ead2d0;
+    border-radius: 5px;
+
+    box-shadow:
+        0 15px 40px rgba(120, 60, 70, 0.13),
+        0 3px 8px rgba(120, 60, 70, 0.08);
+
+    color: #685052;
+    font-family: Georgia, serif;
+    line-height: 2;
+}
+
+/* Detalle decorativo superior */
+
+.papel-carta::before {
+    content: "♥";
+    display: block;
+    text-align: center;
+    color: #d97991;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Encabezado */
+
+.encabezado-carta {
+    text-align: center !important;
+    letter-spacing: 4px;
+    font-size: 12px !important;
+    color: #c36b82;
+    font-weight: bold;
+}
+
+/* Título */
+
+.papel-carta h2 {
+    text-align: center;
+    color: #a94f6d;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+    margin: 15px 0 35px;
+}
+
+/* Párrafos */
+
+.papel-carta p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Saludo */
+
+.papel-carta .saludo {
+    color: #b75c78;
+    font-size: 21px;
+    font-style: italic;
+}
+
+/* Despedida */
+
+.papel-carta .despedida {
+    text-align: right;
+    color: #b75c78;
+    font-style: italic;
+    margin-top: 40px;
+}
+
+/* Decoración inferior */
+
+.papel-carta::after {
+    content: "♡";
+    display: block;
+    text-align: center;
+    color: #d97991;
+    font-size: 30px;
+    margin-top: 25px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    .carta {
+        padding: 55px 15px;
+    }
+
+    .papel-carta {
+        padding: 35px 25px;
+    }
+
+    .papel-carta h2 {
+        font-size: 23px;
+    }
+
+    .papel-carta p {
+        font-size: 15px;
+    }
+}
+
+/* ===== CONTADOR ROMÁNTICO ===== */
+
+.contador-amor {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle at top left, #fff8f5, transparent 50%),
+        linear-gradient(135deg, #fce1e8, #fff0f3, #f9dce5);
+}
+
+.contenido-contador {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    padding: 65px 35px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background: rgba(255, 253, 248, 0.95);
+    border: 1px solid #edcbd4;
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 50px rgba(151, 78, 101, 0.13),
+        inset 0 0 25px rgba(244, 210, 219, 0.15);
+}
+
+/* Pequeña línea decorativa */
+
+.contenido-contador::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    border: 1px solid #f1dce0;
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+/* Encabezado */
+
+.etiqueta-contador {
+    color: #bd7187;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.contenido-contador h2 {
+    color: #a94f6d;
+    font-size: 34px;
+    font-weight: normal;
+    margin: 10px 0 20px;
+}
+
+/* Corazón animado */
+
+.corazon-contador {
+    color: #d97991;
+    font-size: 48px;
+    margin: 15px 0;
+    animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+/* Texto principal */
+
+.texto-contador {
+    color: #805563;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* Número de días */
+
+#dias-juntos {
+    color: #c45b78;
+    font-family: Georgia, serif;
+    font-size: 95px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin: 10px 0;
+    text-shadow: 2px 3px 8px rgba(196, 91, 120, 0.15);
+}
+
+.dias-texto {
+    color: #a94f6d;
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* Frase romántica */
+
+.frase-contador {
+    color: #805563;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.8;
+    margin-top: 35px;
+}
+
+/* Fecha */
+
+.fecha-especial {
+    color: #bd7187;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    .contador-amor {
+        padding: 60px 15px;
+    }
+
+    .contenido-contador {
+        padding: 55px 20px;
+    }
+
+    .contenido-contador h2 {
+        font-size: 27px;
+    }
+
+    #dias-juntos {
+        font-size: 70px;
+    }
+
+    .frase-contador {
+        font-size: 16px;
+    }
+}
+
+/* ===== FINAL ROMÁNTICO ===== */
+
+.final-amor {
+    min-height: 75vh;
+    padding: 60px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #f9dce5,
+        #fff0f3,
+        #fce4ec
+    );
+}
+
+.contenido-final {
+    animation: aparecer-final 2s ease;
+}
+
+.corazon-final {
+    color: #d65b7c;
+    font-size: 85px;
+    animation: latido 1.5s infinite;
+    text-shadow: 0 5px 20px rgba(214, 91, 124, 0.2);
+}
+
+.contenido-final h2 {
+    color: #a94f6d;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.contenido-final p {
+    color: #bd5d7b;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+}
+
+.contenido-final span {
+    display: block;
+    color: #805563;
+    font-size: 16px;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+@keyframes aparecer-final {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .contenido-final h2 {
+        font-size: 48px;
+    }
+
+    .contenido-final p {
+        font-size: 22px;
+    }
+
+    .corazon-final {
+        font-size: 70px;
+    }
+}
